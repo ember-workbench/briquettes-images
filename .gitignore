@@ -1,0 +1,17 @@
+.DS_Store
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+*.log
+*.swp
+*.swo
+*~
+mise.local.toml
+mise.*.local.toml
+.mise/config.local.toml
+
+.agents
+.claude
+node_modules
